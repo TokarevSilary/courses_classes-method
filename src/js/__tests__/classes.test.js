@@ -1,5 +1,14 @@
 import { expect } from "@jest/globals";
-import { Character, Bowman, Swordsman, Magician, Daemon, Undead, Zombie } from "../app.js"
+import { Character } from "../classes/Character.js";
+import { Bowman } from "../classes/Bowman.js";
+import { Swordsman } from "../classes/Swordsman.js";
+import { Magician } from "../classes/Magician.js";
+import { Daemon  } from "../classes/Daemon.js";
+import { Undead  } from "../classes/Undead.js";
+import { Zombie } from "../classes/Zombie.js";
+
+
+
 
 
 test("Name less number error", ()=>{
